@@ -16,7 +16,7 @@ npm run deploy     # 手动将 dist/ 发布到 gh-pages 分支（也可直接用
 
 GitHub Pages：https://cabbage89.github.io/CNSchoolReady/
 
-推送到 `main` 分支时，`.github/workflows/deploy.yml` 会自动构建并部署到 GitHub Pages。
+站点来源于 `gh-pages` 分支（由 `npm run deploy` 构建并发布；需设置 `GH_TOKEN` 环境变量提供 GitHub 令牌）。如需改用 Actions 自动部署，可保留 `.github/workflows/deploy.yml` 并在账号账单正常后启用该工作流。
 
 ## 功能概览
 

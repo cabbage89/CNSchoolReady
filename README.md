@@ -9,7 +9,14 @@ npm install
 npm run dev        # 开发预览，默认 http://localhost:5173
 npm run build      # 生成 dist/ 静态站点，可直接部署或本地打开
 npm run preview    # 预览构建结果
+npm run deploy     # 手动将 dist/ 发布到 gh-pages 分支（也可直接用 GitHub Pages 自动部署）
 ```
+
+## 在线访问
+
+GitHub Pages：https://cabbage89.github.io/CNSchoolReady/
+
+推送到 `main` 分支时，`.github/workflows/deploy.yml` 会自动构建并部署到 GitHub Pages。
 
 ## 功能概览
 
